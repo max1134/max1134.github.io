@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>about</title>
+
+  <!-- Bebas Neue font -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet" />
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 40px;
+      background-color: #1E1E1E;
+      color: aliceblue;
+      min-height: calc(100vh - 80px);
+      display: flex;
+      flex-direction: column;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Top bar */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 48px;
+      letter-spacing: 3px;
+      font-family: 'Bebas Neue', sans-serif;
+      color: aliceblue;
+    }
+
+    .nav a {
+      font-family: 'Bebas Neue', sans-serif;
+      letter-spacing: 2px;
+      font-size: 18px;
+      color: aliceblue;
+      text-decoration: none;
+    }
+
+    /* Main section */
+    .about-section {
+      margin-top: 60px;
+      display: flex;
+      gap: 40px;
+      justify-content: flex-end;
+      align-items: flex-start;
+      width: 100%;
+    }
+
+    .text {
+      max-width: 560px;
+      text-align: left;
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .photo {
+      width: 240px;
+      height: 240px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    /* Bottom centered links */
+    .footer {
+      margin-top: auto;
+      padding-top: 60px;
+      text-align: center;
+    }
+
+    .footer a {
+      display: inline-block;
+      margin: 0 18px;
+      font-family: 'Bebas Neue', sans-serif;
+      letter-spacing: 2px;
+      font-size: 18px;
+      color: aliceblue;
+      text-decoration: none;
+    }
+
+    .footer a:hover,
+    .nav a:hover {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <h1>maximilian vartanian</h1>
+    <div class="nav">
+      <a href="index.html">home</a>
+    </div>
+  </div>
+
+  <div class="about-section">
+    <div class="text">
+      <p>
+        Max Vartanian is a Toronto-based key grip working across commercial, music video, and narrative productions, known for a practical approach, collaborative communication, and reliable on-set execution, with a particular interest in camera movement, specialty rigs, and on-the-fly problem solving.
+      </p>
+    </div>
+
+    <!-- Image placeholder (replace with real photo later) -->
+    <img src="profile.jpg" class="photo">
+
+  </div>
+
+  <div class="footer">
+    <a href="PASTE_GOOGLE_DOC_LINK_HERE" target="_blank">cv</a>
+    <a href="https://www.imdb.com/name/nm5637601/" target="_blank">imdb</a>
+  </div>
+</body>
+</html>
